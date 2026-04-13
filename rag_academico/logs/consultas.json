@@ -1,0 +1,200 @@
+[
+  {
+    "timestamp": "2026-04-13T14:32:17",
+    "query": "El PP1 y PP2 tienen alguna relacion entre si?",
+    "modo": "sin_rag",
+    "chunks_recuperados": [],
+    "respuesta": "Para poder ayudarte mejor, ¿podrías especificar a qué te refieres con \"PP1\" y \"PP2\"? Estos términos pueden tener diferentes significados según el contexto (por ejemplo, en biología, química, informática, educación, etc.). Con un poco más de información podré darte una respuesta más precisa."
+  },
+  {
+    "timestamp": "2026-04-13T14:32:17",
+    "query": "El PP1 y PP2 tienen alguna relacion entre si?",
+    "modo": "con_rag",
+    "chunks_recuperados": [
+      {
+        "text": "TI final —  reporte técnico y presentación \n• Entregar un reporte técnico breve que explique el problema, el contexto, el marco teórico de RAG, \nel diseño del pipeline, las decisiones tomadas, la evaluación realizada, los resultados y las \nlimitaciones. \n• Integrar los avances de PP1 y PP2 dentro del TI, de modo que el TI sea la explicación y análisis del \ntrabajo desarrollado durante el semestre.",
+        "source": "G5 - RAG reducir alucinaciones con evidencia y citas.pdf",
+        "page": 3,
+        "score": 0.6092
+      },
+      {
+        "text": "EIF420-O • Inteligencia Artificial \nSPEC \nRAG (LLM + búsqueda): reducir alucinaciones con evidencia y citas  \nTI + PP1 + PP2 unificados \n \nReglas generales \n• Todo el trabajo del grupo debe mantener coherencia entre investigación, diseño experimental y \nprototipo/simulación. \n• PP1 y PP2 no son trabajos aparte sin relación; forman parte del desarrollo del TI y deben integrarse \nclaramente en el reporte final.",
+        "source": "G5 - RAG reducir alucinaciones con evidencia y citas.pdf",
+        "page": 1,
+        "score": 0.6017
+      },
+      {
+        "text": "recibir una consulta y devolver documentos/fragmentos recuperados relevantes. \n• Entregar evidencia preliminar: al menos 3 consultas de prueba, con sus resultados recuperados, y \nuna breve explicación de qué funciona y qué todavía falta. \nPP2 —  avance de consolidación \n• Ampliar el prototipo para generar una respuesta final apoyada en los documentos recuperados, \ncon una forma visible de referencia o cita (por ejemplo, lista de fuentes, fragmentos citados o \nmarcadores simples).",
+        "source": "G5 - RAG reducir alucinaciones con evidencia y citas.pdf",
+        "page": 2,
+        "score": 0.585
+      }
+    ],
+    "respuesta": "Sí, el PP1 y PP2 tienen una relación directa entre sí. No son trabajos independientes, sino que ambos forman parte del desarrollo del Trabajo Integrador (TI) y deben integrarse claramente en el reporte final. El PP1 se enfoca en entregar evidencia preliminar con consultas de prueba y sus resultados, mientras que el PP2 avanza hacia la consolidación del prototipo, ampliándolo para generar respuestas finales que incluyan referencias visibles a los documentos recuperados. En conjunto, ambos avances se integran dentro del TI para explicar y analizar el trabajo desarrollado durante el semestre, manteniendo coherencia entre investigación, diseño experimental y prototipo.\n\n📚 Fuentes:  \n- G5 - RAG reducir alucinaciones con evidencia y citas.pdf | Páginas: 1, 2, 3"
+  },
+  {
+    "timestamp": "2026-04-13T14:37:33",
+    "query": "¿Cuáles son los 3 pasos principales del proceso RAG según el paper y qué ocurre en cada uno?",
+    "modo": "sin_rag",
+    "chunks_recuperados": [],
+    "respuesta": "El proceso RAG (Retrieval-Augmented Generation) según el paper consta de tres pasos principales:\n\n1. **Recuperación (Retrieval):**  \n   En esta etapa, se busca y recupera información relevante de una base de datos o un conjunto de documentos utilizando una consulta basada en la pregunta o el contexto proporcionado. El objetivo es obtener fragmentos de texto que contengan datos útiles para responder la pregunta.\n\n2. **Fusión (Aggregation):**  \n   Aquí, los fragmentos recuperados se combinan o agregan para formar un contexto coherente y enriquecido. Esto puede implicar seleccionar, ordenar o resumir la información para facilitar su uso en la generación de la respuesta.\n\n3. **Generación (Generation):**  \n   Finalmente, un modelo generativo (como un modelo de lenguaje) utiliza el contexto enriquecido obtenido en el paso anterior para producir una respuesta precisa y coherente a la pregunta inicial.\n\n¿Quieres que te proporcione más detalles o ejemplos de cada paso?"
+  },
+  {
+    "timestamp": "2026-04-13T14:37:33",
+    "query": "¿Cuáles son los 3 pasos principales del proceso RAG según el paper y qué ocurre en cada uno?",
+    "modo": "con_rag",
+    "chunks_recuperados": [
+      {
+        "text": "effective RAG framework.\n• We have summarized the current assessment methods of\nRAG, covering 26 tasks, nearly 50 datasets, outlining\nthe evaluation objectives and metrics, as well as the\ncurrent evaluation benchmarks and tools. Additionally,\nwe anticipate future directions for RAG, emphasizing\npotential enhancements to tackle current challenges.\nThe paper unfolds as follows: Section II introduces the\nmain concept and current paradigms of RAG. The following",
+        "source": "Retrieval-Augmented Generation for Large.pdf",
+        "page": 2,
+        "score": 0.7332
+      },
+      {
+        "text": "main research paradigms from over 100 RAG studies, and\nanalyzing key technologies in the core stages of “Retrieval,”\n“Generation,” and “Augmentation.” On the other hand, current\nresearch tends to focus more on methods, lacking analysis and\nsummarization of how to evaluate RAG. This paper compre-\nhensively reviews the downstream tasks, datasets, benchmarks,\nand evaluation methods applicable to RAG. Overall, this\npaper sets out to meticulously compile and categorize the",
+        "source": "Retrieval-Augmented Generation for Large.pdf",
+        "page": 1,
+        "score": 0.703
+      },
+      {
+        "text": "4\nFig. 3. Comparison between the three paradigms of RAG. (Left) Naive RAG mainly consists of three parts: indexing, retrieval and generation. (Middle)\nAdvanced RAG proposes multiple optimization strategies around pre-retrieval and post-retrieval, with a process similar to the Naive RAG, still following a\nchain-like structure. (Right) Modular RAG inherits and develops from the previous paradigm, showcasing greater flexibility overall. This is evident in the",
+        "source": "Retrieval-Augmented Generation for Large.pdf",
+        "page": 4,
+        "score": 0.701
+      }
+    ],
+    "respuesta": "Los 3 pasos principales del proceso RAG según el paper son:\n\n1. **Indexing (Indexación)**: Es la primera parte del proceso en el paradigma Naive RAG, donde se organiza y almacena la información que será utilizada para la recuperación posterior.\n\n2. **Retrieval (Recuperación)**: En esta etapa se busca y extrae la información relevante desde el índice creado, que servirá como base para la generación de respuestas.\n\n3. **Generation (Generación)**: Finalmente, se utiliza la información recuperada para generar la respuesta o contenido solicitado.\n\nEstos pasos conforman la estructura básica del proceso RAG, especialmente en el paradigma Naive RAG, que sigue una cadena secuencial de estas tres fases (indexing, retrieval y generation) [Fragmento 3, p.4]. Además, existen paradigmas más avanzados que optimizan estas etapas, pero el proceso fundamental sigue siendo el mismo [Fragmento 2, p.1].\n\n📚 Fuentes:  \n- Retrieval-Augmented Generation for Large.pdf, páginas 1, 2 y 4"
+  },
+  {
+    "timestamp": "2026-04-13T14:38:39",
+    "query": "clear",
+    "modo": "sin_rag",
+    "chunks_recuperados": [],
+    "respuesta": "¡Claro! ¿En qué puedo ayudarte hoy?"
+  },
+  {
+    "timestamp": "2026-04-13T14:38:39",
+    "query": "clear",
+    "modo": "con_rag",
+    "chunks_recuperados": [
+      {
+        "text": "consistency. It delineates the connections between different\nconcepts and entities, markedly reducing the potential for\nillusions. Another advantage is the transformation of the\ninformation retrieval process into instructions that LLM can\ncomprehend, thereby enhancing the accuracy of knowledge\nretrieval and enabling LLM to generate contextually coherent\nresponses, thus improving the overall efficiency of the RAG\nsystem. To capture the logical relationship between document",
+        "source": "Retrieval-Augmented Generation for Large.pdf",
+        "page": 8,
+        "score": 0.5745
+      },
+      {
+        "text": "ScreenEval\n[158] - 52 English ✗ ✔ ✗ Detection Document Summary AUROC\nCOVID-QA N/A English ✗ ✔ ✗ Detection Question Answer AUROC\nDROP N/A English ✗ ✔ ✗ Detection Question Answer AUROC\nOpen Assistant N/A English ✗ ✔ ✗ Detection Question Answer AUROCRealHall\n[90] TriviaQA N/A English ✗ ✔ ✗ Detection Question Answer AUROC\nLSum\n[85] - 6,166 English ✗ ✔ ✗ Detection Document Summary Balanced Acc\nHotpotQA 250 English ✗ ✔ ✗ Detection Question Answer AUROCSAC3",
+        "source": "ASurvey on Hallucination in Large Language Models.pdf",
+        "page": 17,
+        "score": 0.5666
+      },
+      {
+        "text": "donde el sistema todavía falle o cite mal. \n• Explicación breve de por qué una configuración fue preferible a otra. \n9. Demo/defensa en vivo \n• Mostrar en vivo al menos 3 consultas y cómo el sistema recupera evidencia antes de responder. \n• Explicar qué corpus se está usando y por qué fue escogido. \n• Responder una modificación breve del docente, por ejemplo: cambiar una consulta, limitar el \nnúmero de documentos recuperados o mostrar qué pasa si se elimina la recuperación.",
+        "source": "G5 - RAG reducir alucinaciones con evidencia y citas.pdf",
+        "page": 3,
+        "score": 0.565
+      }
+    ],
+    "respuesta": "No hay evidencia suficiente en los fragmentos proporcionados para responder a la pregunta \"clear\" ya que no se especifica el contexto o el contenido de la pregunta. \n\n📚 Fuentes:  \n- Retrieval-Augmented Generation for Large.pdf, p. 8  \n- ASurvey on Hallucination in Large Language Models.pdf, p. 17  \n- G5 - RAG reducir alucinaciones con evidencia y citas.pdf, p. 3"
+  },
+  {
+    "timestamp": "2026-04-13T14:39:48",
+    "query": "¿Cuáles son los 3 pasos principales del proceso RAG según el paper y qué ocurre en cada uno?",
+    "modo": "sin_rag",
+    "chunks_recuperados": [],
+    "respuesta": "El proceso RAG (Retrieval-Augmented Generation) según el paper consta de tres pasos principales:\n\n1. **Recuperación (Retrieval):**  \n   En este paso, se utiliza un sistema de recuperación de información para buscar y extraer documentos o fragmentos relevantes de una base de datos o corpus, basándose en la consulta o pregunta del usuario. El objetivo es obtener contexto adicional que pueda ayudar a generar una respuesta más precisa y fundamentada.\n\n2. **Fusión (Aggregation):**  \n   Aquí se combinan o agregan los documentos recuperados para formar un contexto coherente y útil. Esto puede implicar seleccionar los fragmentos más relevantes, ordenar la información o resumir el contenido para que el modelo de generación pueda procesarlo de manera eficiente.\n\n3. **Generación (Generation):**  \n   Finalmente, un modelo generativo (como un modelo de lenguaje basado en transformers) utiliza el contexto proporcionado por la etapa de fusión para producir una respuesta o texto generado que responde a la consulta inicial. Este paso aprovecha la información recuperada para mejorar la precisión y relevancia del output generado.\n\n¿Quieres que te proporcione más detalles o ejemplos sobre alguno de estos pasos?"
+  },
+  {
+    "timestamp": "2026-04-13T14:39:48",
+    "query": "¿Cuáles son los 3 pasos principales del proceso RAG según el paper y qué ocurre en cada uno?",
+    "modo": "con_rag",
+    "chunks_recuperados": [
+      {
+        "text": "effective RAG framework.\n• We have summarized the current assessment methods of\nRAG, covering 26 tasks, nearly 50 datasets, outlining\nthe evaluation objectives and metrics, as well as the\ncurrent evaluation benchmarks and tools. Additionally,\nwe anticipate future directions for RAG, emphasizing\npotential enhancements to tackle current challenges.\nThe paper unfolds as follows: Section II introduces the\nmain concept and current paradigms of RAG. The following",
+        "source": "Retrieval-Augmented Generation for Large.pdf",
+        "page": 2,
+        "score": 0.7332
+      },
+      {
+        "text": "main research paradigms from over 100 RAG studies, and\nanalyzing key technologies in the core stages of “Retrieval,”\n“Generation,” and “Augmentation.” On the other hand, current\nresearch tends to focus more on methods, lacking analysis and\nsummarization of how to evaluate RAG. This paper compre-\nhensively reviews the downstream tasks, datasets, benchmarks,\nand evaluation methods applicable to RAG. Overall, this\npaper sets out to meticulously compile and categorize the",
+        "source": "Retrieval-Augmented Generation for Large.pdf",
+        "page": 1,
+        "score": 0.703
+      },
+      {
+        "text": "4\nFig. 3. Comparison between the three paradigms of RAG. (Left) Naive RAG mainly consists of three parts: indexing, retrieval and generation. (Middle)\nAdvanced RAG proposes multiple optimization strategies around pre-retrieval and post-retrieval, with a process similar to the Naive RAG, still following a\nchain-like structure. (Right) Modular RAG inherits and develops from the previous paradigm, showcasing greater flexibility overall. This is evident in the",
+        "source": "Retrieval-Augmented Generation for Large.pdf",
+        "page": 4,
+        "score": 0.701
+      }
+    ],
+    "respuesta": "Los 3 pasos principales del proceso RAG según el paper son:\n\n1. **Indexing (Indexación):** Es la primera parte del proceso en el paradigma Naive RAG, donde se organiza y almacena la información que será utilizada para la recuperación posterior.\n\n2. **Retrieval (Recuperación):** En esta etapa se recupera la información relevante desde el índice creado, que servirá como base para la generación de contenido.\n\n3. **Generation (Generación):** Finalmente, con la información recuperada, se genera la respuesta o contenido solicitado.\n\nEstos pasos forman la estructura básica del paradigma Naive RAG, que luego es optimizada en paradigmas más avanzados manteniendo esta cadena de procesos (indexing → retrieval → generation) [Fragmento 3, p.4]. Además, el paper menciona que el análisis de las tecnologías clave se centra en estas etapas de \"Retrieval,\" \"Generation,\" y \"Augmentation\" [Fragmento 2, p.1].\n\n📚 Fuentes:  \n- Retrieval-Augmented Generation for Large.pdf, p.1  \n- Retrieval-Augmented Generation for Large.pdf, p.4"
+  },
+  {
+    "timestamp": "2026-04-13T14:46:52",
+    "query": "¿Qué es una alucinación en un LLM y cuáles son los dos tipos principales según el paper?",
+    "modo": "sin_rag",
+    "chunks_recuperados": [],
+    "respuesta": "En el contexto de los modelos de lenguaje grande (LLM, por sus siglas en inglés), una **alucinación** se refiere a cuando el modelo genera información que es incorrecta, falsa o no está respaldada por los datos de entrenamiento o la realidad, pero que presenta con confianza como si fuera verdadera.\n\nSegún el paper, los dos tipos principales de alucinaciones en LLM son:\n\n1. **Alucinaciones factuales**: Ocurren cuando el modelo produce datos o hechos que son incorrectos o inventados, como fechas, nombres, eventos o estadísticas que no corresponden a la realidad.\n\n2. **Alucinaciones de contenido**: Se refieren a la generación de información que, aunque puede parecer coherente y plausible, no tiene base en el contexto o en la información proporcionada, incluyendo detalles inventados o inferencias erróneas.\n\nEstos dos tipos reflejan diferentes maneras en que un LLM puede desviarse de la verdad o la precisión en sus respuestas."
+  },
+  {
+    "timestamp": "2026-04-13T14:46:52",
+    "query": "¿Qué es una alucinación en un LLM y cuáles son los dos tipos principales según el paper?",
+    "modo": "con_rag",
+    "chunks_recuperados": [
+      {
+        "text": "2 DEFINITIONS\nFor the sake of a comprehensive understanding of hallucinations in LLMs, we commence with a\nsuccinct introduction to LLMs (§2.1), delineating the scope of this survey. Subsequently, we delve\ninto the training stages of LLMs (§2.2), as a thorough understanding of the training mechanisms\ncontributes significantly to elucidating the origins of hallucinations. Lastly, we expound upon the\nconcept of hallucinations in LLMs (§2.3), further categorizing it into two distinct types.",
+        "source": "ASurvey on Hallucination in Large Language Models.pdf",
+        "page": 3,
+        "score": 0.7114
+      },
+      {
+        "text": "LLM and then delve into the factors contributing to hallucinations. Subsequently, we present a thorough\noverview of hallucination detection methods and benchmarks. Our discussion then transfers to representative\nmethodologies for mitigating LLM hallucinations. Additionally, we delve into the current limitations faced\nby retrieval-augmented LLMs in combating hallucinations, offering insights for developing more robust IR",
+        "source": "ASurvey on Hallucination in Large Language Models.pdf",
+        "page": 1,
+        "score": 0.7057
+      },
+      {
+        "text": "of hallucinations in the realm of LLM (§2). Subsequently, we analyze factors contributing to LLM\nhallucinations in depth (§3), followed by a review of various strategies and benchmarks employed\nfor the reliable detection of hallucinations in LLMs (§4). We then detail a spectrum of approaches\ndesigned to mitigate these hallucinations (§5). Concluding, we delve into the challenges faced by\ncurrent RAG systems (§6) and delineate potential pathways for forthcoming research (§7).\n2 DEFINITIONS",
+        "source": "ASurvey on Hallucination in Large Language Models.pdf",
+        "page": 3,
+        "score": 0.7004
+      }
+    ],
+    "respuesta": "Una alucinación en un LLM (modelo de lenguaje grande) se refiere a la generación de información incorrecta o no verídica por parte del modelo. Según el paper, se define y categoriza el concepto de alucinaciones en LLMs en la sección 2.3, donde se mencionan dos tipos principales de alucinaciones, aunque los fragmentos proporcionados no detallan explícitamente cuáles son esos dos tipos.\n\nPor lo tanto, con base en los fragmentos disponibles, sabemos que el paper aborda la definición de alucinaciones en LLMs y las clasifica en dos tipos principales, pero no se especifican esos tipos en los fragmentos proporcionados.\n\n📚 Fuentes:  \n- ASurvey on Hallucination in Large Language Models.pdf, página 3 (sección 2 DEFINITIONS y 2.3)"
+  },
+  {
+    "timestamp": "2026-04-13T14:58:58",
+    "query": "¿Qué es una alucinación en un LLM y cuáles son los dos tipos principales según el paper?",
+    "modo": "sin_rag",
+    "chunks_recuperados": [],
+    "respuesta": "En el contexto de los modelos de lenguaje grande (LLM, por sus siglas en inglés), una **alucinación** se refiere a cuando el modelo genera información que es incorrecta, falsa o no está respaldada por los datos de entrenamiento o la realidad. Es decir, el modelo \"inventa\" detalles o hechos que no son verdaderos, aunque lo presente con confianza y coherencia.\n\nSegún el paper, los dos tipos principales de alucinaciones en LLM son:\n\n1. **Alucinaciones factuales**: Ocurren cuando el modelo produce datos o hechos que son incorrectos o no verificables. Por ejemplo, afirmar una fecha, un evento o una estadística que no corresponde con la realidad.\n\n2. **Alucinaciones no factuales o de contenido**: Se refieren a la generación de información que, aunque puede no ser estrictamente falsa, es irrelevante, incoherente o inconsistente con el contexto o la tarea solicitada. Esto incluye respuestas que no tienen sentido lógico o que se desvían del tema.\n\nEstos dos tipos ayudan a categorizar los errores que cometen los LLM y orientan las estrategias para mejorar su precisión y confiabilidad."
+  },
+  {
+    "timestamp": "2026-04-13T14:58:58",
+    "query": "¿Qué es una alucinación en un LLM y cuáles son los dos tipos principales según el paper?",
+    "modo": "con_rag",
+    "chunks_recuperados": [
+      {
+        "text": "2 DEFINITIONS\nFor the sake of a comprehensive understanding of hallucinations in LLMs, we commence with a\nsuccinct introduction to LLMs (§2.1), delineating the scope of this survey. Subsequently, we delve\ninto the training stages of LLMs (§2.2), as a thorough understanding of the training mechanisms\ncontributes significantly to elucidating the origins of hallucinations. Lastly, we expound upon the\nconcept of hallucinations in LLMs (§2.3), further categorizing it into two distinct types.",
+        "source": "ASurvey on Hallucination in Large Language Models.pdf",
+        "page": 3,
+        "score": 0.7114
+      },
+      {
+        "text": "LLM and then delve into the factors contributing to hallucinations. Subsequently, we present a thorough\noverview of hallucination detection methods and benchmarks. Our discussion then transfers to representative\nmethodologies for mitigating LLM hallucinations. Additionally, we delve into the current limitations faced\nby retrieval-augmented LLMs in combating hallucinations, offering insights for developing more robust IR",
+        "source": "ASurvey on Hallucination in Large Language Models.pdf",
+        "page": 1,
+        "score": 0.7057
+      },
+      {
+        "text": "of hallucinations in the realm of LLM (§2). Subsequently, we analyze factors contributing to LLM\nhallucinations in depth (§3), followed by a review of various strategies and benchmarks employed\nfor the reliable detection of hallucinations in LLMs (§4). We then detail a spectrum of approaches\ndesigned to mitigate these hallucinations (§5). Concluding, we delve into the challenges faced by\ncurrent RAG systems (§6) and delineate potential pathways for forthcoming research (§7).\n2 DEFINITIONS",
+        "source": "ASurvey on Hallucination in Large Language Models.pdf",
+        "page": 3,
+        "score": 0.7004
+      }
+    ],
+    "respuesta": "Una alucinación en un modelo de lenguaje grande (LLM) se refiere a la generación de información incorrecta o no verídica por parte del modelo. Según el paper, para entender las alucinaciones en LLMs, primero se introduce el concepto general de LLMs y sus etapas de entrenamiento, lo cual ayuda a esclarecer el origen de estas alucinaciones. Luego, se define el concepto de alucinaciones en LLMs y se clasifican en dos tipos principales, aunque los fragmentos no especifican cuáles son esos dos tipos en detalle. \n\nPor lo tanto, con base en los fragmentos proporcionados, sabemos que:\n- Una alucinación en un LLM es un fenómeno donde el modelo genera información errónea o falsa.\n- El paper categoriza las alucinaciones en dos tipos principales, pero no se detallan en los fragmentos disponibles.\n\n📚 Fuentes:  \n- ASurvey on Hallucination in Large Language Models.pdf, pág. 3 (Fragmentos 1 y 3)"
+  }
+]
